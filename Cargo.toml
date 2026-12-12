@@ -2,7 +2,7 @@
 name = "memrium-secrets"
 version = "0.1.0"
 description = "The Memrium secret service: org.freedesktop.secrets and a NetworkManager secret agent over one encrypted vault, plus a password prompt."
-license = "MIT"
+license = "GPL-3.0-or-later"
 repository = "https://github.com/Supchik22/memrium-secrets"
 edition = "2021"
 

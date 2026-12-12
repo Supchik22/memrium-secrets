@@ -12,4 +12,4 @@ The secret service of the [Memrium](https://github.com/Supchik22/memrium-desktop
 cargo run --release --bin memrium_secrets
 ```
 
-License: MIT.
+License: [GPL 3.0 or later](LICENSE).
