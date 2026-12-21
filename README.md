@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="icon-dark.png">
+    <img src="icon.png" width="128" height="128" alt="memrium-secrets">
+  </picture>
+</p>
+
 # memrium-secrets
 
 The secret service of the [Memrium](https://github.com/Supchik22/memrium-desktop) desktop.
