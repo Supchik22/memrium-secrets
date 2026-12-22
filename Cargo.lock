@@ -383,7 +383,7 @@ dependencies = [
 [[package]]
 name = "chebrium"
 version = "0.1.0"
-source = "git+https://github.com/Supchik22/chebrium#0de9ff66e3ee4bc535d286a8af256f429026f3b1"
+source = "git+https://github.com/Supchik22/chebrium#1129fb6f46b4ccf6cc39a8bd49b9007475598935"
 dependencies = [
  "bytemuck",
  "libc",
@@ -1091,7 +1091,7 @@ dependencies = [
 [[package]]
 name = "memrium-markdown"
 version = "0.1.0"
-source = "git+https://github.com/Supchik22/chebrium#0de9ff66e3ee4bc535d286a8af256f429026f3b1"
+source = "git+https://github.com/Supchik22/chebrium#1129fb6f46b4ccf6cc39a8bd49b9007475598935"
 
 [[package]]
 name = "memrium-secrets"
